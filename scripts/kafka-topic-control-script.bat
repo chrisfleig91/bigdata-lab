@@ -1,0 +1,1 @@
+docker exec -it bigdata-lab-kafka-1 kafka-console-consumer --bootstrap-server localhost:9092 --topic traffic-raw-json --from-beginning --max-messages 10
